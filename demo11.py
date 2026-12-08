@@ -1,0 +1,6 @@
+a = input("Enter number1:- ")
+b = input("Enter numbur2:- ")
+c = int(a) + int(b)
+print("A value is ",a)
+print("B value is ",b)
+print("sum is ",c)
